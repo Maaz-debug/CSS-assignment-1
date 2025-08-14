@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product card assignment</title>
+    <style>
+        #div1 {
+            border-style: solid;
+            width: 300px;
+            height: 500px;
+            border-radius: 30px;
+            border-color: rgb(2, 108, 108);
+            box-shadow: 4px 2px 7px gray;
+        }
+
+        #div2 {
+            border-style: outset;
+            width: 300px;
+            height: 500px;
+            border-radius: 30px;
+            border-color: rgb(72, 25, 25);
+            background-color: rgb(252, 234, 213);
+            box-shadow: 4px 2px 7px gray;
+            border-width: 3px;
+        }
+
+        #div3 {
+            border-style: dotted;
+            width: 300px;
+            height: 500px;
+            border-radius: 30px;
+            background-color: rgb(183, 220, 227);
+            border-color: rgb(7, 87, 101);
+            box-shadow: 4px 2px 7px gray;
+
+        }
+
+        #div4 {
+            border-style: dashed;
+            width: 300px;
+            height: 500px;
+            border-radius: 30px;
+            background-color: pink;
+            border-color: rgb(155, 65, 80);
+            box-shadow: 4px 2px 7px gray;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        #shoesimg {
+            width: 220px;
+            margin: 35px;
+            margin-bottom: 5px;
+            margin-top: 5px;
+        }
+
+        .phead {
+            text-align: center;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+            color: darkcyan;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 5px;
+            color: gray;
+        }
+
+        .rating {
+            width: 180px;
+            margin-left: 55px;
+
+        }
+
+        .prize {
+            text-align: center;
+            letter-spacing: 2px;
+            color: darkcyan;
+            margin-bottom: 0px;
+        }
+
+        .buy {
+            margin-top: 1px;
+            text-align: center;
+            font-size: x-large;
+            color: white;
+            background-color: darkcyan;
+            padding-top: 1px;
+            padding-bottom: 6px;
+            border-bottom-left-radius: 25px;
+            border-bottom-right-radius: 25px;
+            border-color: rgb(2, 108, 108);
+            border-style: solid;
+        }
+
+        #watchimg {
+            width: 140px;
+            margin: 75px;
+            margin-bottom: 5px;
+            margin-top: 34px;
+        }
+
+        #airpodsimg {
+            width: 150px;
+            margin: 75px;
+            margin-bottom: 5px;
+            margin-top: 5px;
+        }
+
+        #iphoneimg {
+            width: 130px;
+            margin: 85px;
+            margin-bottom: 5px;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="div1">
+            <img src="./images/shoes.jpg" alt="shoes" id="shoesimg">
+            <h2 class="phead">Shoes</h2>
+            <p>Navy blue high-top sneakers with a sleek design, featuring a mix of suede and smooth leather textures,
+                metal eyelets, and durable white rubber soles for all-day comfort and style.</p>
+            <h2 class="prize">$100.00</h2>
+            <img src="/images/rating.png" class="rating">
+            <h3 class="buy">Buy now</h3>
+        </div>
+        <div id="div2">
+            <img src="./images/watch.png" alt="watch" id="watchimg">
+            <h2 class="phead" style="color: rgb(87, 20, 20);">watch</h2>
+            <p>Elegant black chronograph watch with a stainless steel case, detailed multi-function dial, and genuine
+                leather strap, blending precision, durability, and timeless style.</p>
+            <h2 class="prize" style="color: rgb(87, 20, 20);">$70.84</h2>
+            <img src="./images/rating.png" alt="rating" class="rating">
+            <h3 class="buy" style="background-color: rgb(72, 25, 25); color: bisque; border-color: rgb(72, 25, 25);">Buy
+                now</h3>
+        </div>
+        <div id="div3">
+            <img src="./images/airpods.png" alt="airpods" id="airpodsimg">
+            <h2 class="phead" style="color: rgb(7, 87, 101);">Airpods</h2>
+            <p>Unleash your unique style with these custom blue AirPods (3rd generation). Featuring a striking finish,
+                they deliver the signature AirPods experience—seamless connectivity, spatial audio</p>
+            <h2 class="prize" style="color: rgb(7, 87, 101);">$40.00 </h2>
+            <img src="./images/rating.png" alt="rating" class="rating">
+            <h3 class="buy"
+                style="background-color:  rgb(7, 87, 101); color: rgb(183, 220, 227);  border-color: rgb(7, 87, 101);">
+                Buy now</h3>
+        </div>
+        <div id="div4">
+            <img src="./images/iphone.png" alt="iphone" id="iphoneimg">
+            <h2 class="phead" style="color: rgb(155, 65, 80);">iphone</h2>
+            <p>Capture life in a new light with the iPhone 13 in Pink. Featuring a powerful dual-camera system and a
+                brilliant Super Retina XDR display, it delivers speed, style, and exceptional photos in one beautiful
+                device.</p>
+            <h2 class="prize" style="color: rgb(155, 65, 80);">$1000.00 </h2>
+            <img src="./images/rating.png" alt="rating" class="rating">
+            <h3 class="buy" style="background-color: rgb(155, 65, 80); color: pink; border-color: rgb(155, 65, 80);">Buy
+                now</h3>
+        </div>
+    </div>
+</body>
+
+</html>
